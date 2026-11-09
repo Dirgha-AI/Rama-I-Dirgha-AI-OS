@@ -1,6 +1,10 @@
+<div align="center">
+
 # Rama I — Dirgha AI OS
 
 **Vision & roadmap for our agentic, sovereign AI operating system.**
+
+</div>
 
 This repository is the **public plan** for Dirgha AI OS — Android, iOS, or Windows reimagined for the agent era. Series I of the Rama line.
 
