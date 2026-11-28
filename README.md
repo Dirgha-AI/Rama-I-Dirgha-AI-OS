@@ -30,7 +30,7 @@ These are the core repositories under the [Dirgha-AI GitHub organization](https:
 ---
 
 ## 💎 Investors & Partners
-Are you looking to partner with or invest in the future of agentic infrastructure? Read our **[Investor Pitch: The Agentic Infrastructure Play](INVESTORS.md)** to understand our hybrid business model and where we stand today. For inquiries, reach out to **[partner@dirgha.ai](mailto:partner@dirgha.ai)**.
+Are you looking to partner with or invest in the future of agentic infrastructure? Read our **[Investor Pitch: The Agentic Infrastructure Play](INVESTORS.md)** to understand our hybrid business model and where we stand today. For inquiries, reach out to **[hello@dirgha.ai](mailto:hello@dirgha.ai)**.
 
 ---
 
@@ -98,7 +98,7 @@ The physical and cryptoeconomic foundation.
 In the legacy economy, value accrued to those who wrote software. In the agentic economy, value accrues to those who can autonomously orchestrate work. Our mission is to provide the infrastructure layer for sovereign compute globally — secure, open, and decentralized.
 
 **Live platform:** [dirgha.ai](https://dirgha.ai)  
-**Partnerships:** [partner@dirgha.ai](mailto:partner@dirgha.ai)  
+**Partnerships:** [hello@dirgha.ai](mailto:hello@dirgha.ai)  
 **Contributing:** Each repository ships a `CONTRIBUTING.md` and `CODE_OF_CONDUCT.md`.
 
 ---
