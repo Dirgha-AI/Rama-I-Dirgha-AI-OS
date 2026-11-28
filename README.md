@@ -25,14 +25,14 @@ These are the core repositories under the [Dirgha-AI GitHub organization](https:
 | [**dirgha**](https://github.com/Dirgha-AI/dirgha) | Local coding agent (`@dirgha/code`), loopback SSE gateway, host-scoped execution (`hostd`), desktop sidecar, and MuJoCo robotics harness. | Apache-2.0 | `v2.0.3` |
 | [**arniko**](https://github.com/Dirgha-AI/arniko) | Pre-release code, IaC, container, and supply-chain security scanner with reachability, execution proofs, and CSAF 2.0 VEX. | Apache-2.0 OR MPL-2.0 | `v0.2.1` |
 | [**lokahi**](https://github.com/Dirgha-AI/lokahi) | Deterministic fail-closed policy firewall for MCP tool calls and VLA robot action chunks (`pip install lokahi`). | Apache-2.0 | `v1.3.1` |
-| [**abundance-protocol**](https://github.com/Dirgha-AI/abundance-protocol) | Non-custodial agent spend caps, `x402` metering, ERC-4337 session budgets, and Web3 + fiat payment rails. | Apache-2.0 | Preview (`v0.1.0`) |
+| [**abundance**](https://github.com/Dirgha-AI/abundance) | Non-custodial agent spend caps, `x402` metering, EIP-712 dual-signature escrow, 2-of-3 Safe + Zodiac Roles, and AP2 mandates. | Apache-2.0 | Preview (`v0.1.1`) |
 | [**ahimsa-ai**](https://github.com/Dirgha-AI/ahimsa-ai) | Design-time AI impact assessments that compile into LOKAHI runtime manifests. | Apache-2.0 | `v0.1.1` |
 | [**Rama I — Dirgha AI OS**](https://github.com/Dirgha-AI/Rama-I-Dirgha-AI-OS) | This repo. Vision & architecture roadmap for sovereign agentic computers and physical-AI conformance. | Apache-2.0 | Roadmap |
 
 ---
 
 ## 💎 Investors & Partners
-For current verified metrics, active software milestones, or grant and pilot inquiries, see [dirgha.ai](https://dirgha.ai) or reach out to **[hello@dirgha.ai](mailto:hello@dirgha.ai)** / **[salik@dirgha.ai](mailto:salik@dirgha.ai)**. Historical April 2026 investor notes are preserved in [`archive/INVESTORS.md`](archive/INVESTORS.md).
+For current verified metrics, active software milestones, or grant and pilot inquiries, see [dirgha.ai](https://dirgha.ai) or reach out to **[hello@dirgha.ai](mailto:hello@dirgha.ai)**. Historical April 2026 investor notes are preserved in [`archive/INVESTORS.md`](archive/INVESTORS.md).
 
 ---
 
