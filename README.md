@@ -8,24 +8,24 @@
 
 This repository is the **public plan** for Dirgha AI OS — Android, iOS, or Windows reimagined for the agent era. Series I of the Rama line.
 
-It is not yet released. What lives here is the architecture, the roadmap, the working principles, and the engineering depth that ties our software ecosystem (`dirgha-code`, `writer-studio`, `creator-studio`, `abundance-protocol`, `arniko`) to our hardware ambitions.
+It is not yet released. What lives here is the architecture, the roadmap, the working principles, and the engineering depth that ties the **Dirgha Suite** — the open-source security harness and payment rail for AI, autonomous agents, and robots (`dirgha`, `arniko`, `lokahi`, `abundance-protocol`) — to our long-term hardware and physical-AI ambitions.
 
-We believe software is no longer the bottleneck. The bottleneck is *application* — deploying agentic intelligence into real industries, real workflows, real problems. Dirgha AI OS is our long-form bet on how that gets done: open-source, community-driven, sovereign by default.
+We believe software is no longer the bottleneck. The bottleneck is *verifiable execution* — deploying autonomous agents and physical-AI systems into real industries, real workflows, and real machines with deterministic rules, offline-verifiable receipts, and bounded spend. Dirgha AI OS is our long-form bet on how that gets done: open-source, community-driven, sovereign by default.
 
 ---
 
 ## 🛠️ The Ecosystem
 
-These are the products that ship under the [Dirgha-AI GitHub organization](https://github.com/Dirgha-AI), and which Rama I will eventually integrate into one OS:
+These are the core repositories under the [Dirgha-AI GitHub organization](https://github.com/Dirgha-AI):
 
-| Repo | What it does | Status |
-|---|---|---|
-| [**dirgha-code**](https://github.com/Dirgha-AI/dirgha-code) | AI coding agent for your terminal. Your keys, your machine, any model. | Released |
-| [**writer-studio**](https://github.com/Dirgha-AI/writer-studio) | Long-form writing studio — science, fiction, screenplays, research. Outline, manuscript, voice, and agents in one workspace. | Building |
-| [**creator-studio**](https://github.com/Dirgha-AI/creator-studio) | Creator workspace — agents handle the production, posting, and monetization grind. | Building |
-| [**abundance-protocol**](https://github.com/Dirgha-AI/abundance-protocol) | Decentralized compute and labor network. Rent GPUs, run agents, settle on Bitcoin. | Building |
-| [**arniko**](https://github.com/Dirgha-AI/arniko) | AI security scanner. Every tool, one unified report. | Building |
-| [**Rama I — Dirgha AI OS**](https://github.com/Dirgha-AI/Rama-I-Dirgha-AI-OS) | This repo. Vision & roadmap for the agentic, sovereign AI operating system. | Roadmap |
+| Repo | What it does | License | Status |
+|---|---|---|---|
+| [**dirgha**](https://github.com/Dirgha-AI/dirgha) | Local coding agent (`@dirgha/code`), loopback SSE gateway, host-scoped execution (`hostd`), desktop sidecar, and MuJoCo robotics harness. | Apache-2.0 | `v2.0.3` |
+| [**arniko**](https://github.com/Dirgha-AI/arniko) | Pre-release code, IaC, container, and supply-chain security scanner with reachability, execution proofs, and CSAF 2.0 VEX. | Apache-2.0 OR MPL-2.0 | `v0.2.1` |
+| [**lokahi**](https://github.com/Dirgha-AI/lokahi) | Deterministic fail-closed policy firewall for MCP tool calls and VLA robot action chunks (`pip install lokahi`). | Apache-2.0 | `v1.3.1` |
+| [**abundance-protocol**](https://github.com/Dirgha-AI/abundance-protocol) | Non-custodial agent spend caps, `x402` metering, ERC-4337 session budgets, and Web3 + fiat payment rails. | Apache-2.0 | Preview (`v0.1.0`) |
+| [**ahimsa-ai**](https://github.com/Dirgha-AI/ahimsa-ai) | Design-time AI impact assessments that compile into LOKAHI runtime manifests. | Apache-2.0 | `v0.1.1` |
+| [**Rama I — Dirgha AI OS**](https://github.com/Dirgha-AI/Rama-I-Dirgha-AI-OS) | This repo. Vision & architecture roadmap for sovereign agentic computers and physical-AI conformance. | Apache-2.0 | Roadmap |
 
 ---
 
@@ -45,7 +45,7 @@ Dirgha is the "Linux moment" for the Agentic Era—an open-source, sovereign fou
 ---
 
 ## 🌱 The Seed: Why the CLI Comes First
-Every operating system starts with a kernel. **[Dirgha Code](https://github.com/Dirgha-AI/dirgha-code)** — the open-source command-line agent — is the kernel of Dirgha AI OS. It is the smallest, most installable, most hackable piece of the system: 543 KB, one install command, 17 LLM providers, runs offline with local models, ships under FSL→MIT.
+Every operating system starts with a kernel. **[Dirgha](https://github.com/Dirgha-AI/dirgha)** (`@dirgha/code`) — the open-source local coding agent, loopback gateway, and host execution runtime — is the kernel of the Dirgha Suite. It runs offline with local models or any configured provider, ships under **Apache-2.0**, and enforces deterministic LOKAHI rules before tools execute.
 
 Read **[Why Bharat Needs a Sovereign Coding CLI](WHY_BHARAT_NEEDS_DIRGHA_CLI.md)** for the strategic case — including concrete latency numbers from Bengaluru, the cost structure for self-taught developers in Tier-2 cities, the layered view of AI sovereignty, and an honest list of what the CLI does *not* solve.
 
