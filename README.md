@@ -2,11 +2,13 @@
 
 # Rama I — Dirgha AI OS
 
-**Vision & roadmap for our agentic, sovereign AI operating system.**
+**Long-horizon architecture, sovereign compute essays, and roadmap archive for Dirgha AI.**
 
 </div>
 
-This repository is the **public plan** for Dirgha AI OS — Android, iOS, or Windows reimagined for the agent era. Series I of the Rama line.
+> **Repository scope:** This repository is a **public vision, essays, and architecture archive** — not a shipping operating system release. For active, tested open-source software, see [`Dirgha-AI/dirgha`](https://github.com/Dirgha-AI/dirgha) (`v2.0.3`), [`Dirgha-AI/arniko`](https://github.com/Dirgha-AI/arniko) (`v0.2.1`), [`Dirgha-AI/lokahi`](https://github.com/Dirgha-AI/lokahi) (`v1.3.1`), and [`Dirgha-AI/abundance`](https://github.com/Dirgha-AI/abundance) (`v0.1.1` preview). Earlier April 2026 planning drafts are preserved under [`archive/`](archive/README.md).
+
+This repository documents the long-term direction for Dirgha AI OS — how open, local-first security harnesses, verifiable traces, and sovereign compute fit together over a multi-year horizon.
 
 It is not yet released. What lives here is the architecture, the roadmap, the working principles, and the engineering depth that ties the **Dirgha Suite** — the open-source security harness and payment rail for AI, autonomous agents, and robots (`dirgha`, `arniko`, `lokahi`, `abundance-protocol`) — to our long-term hardware and physical-AI ambitions.
 
@@ -30,7 +32,7 @@ These are the core repositories under the [Dirgha-AI GitHub organization](https:
 ---
 
 ## 💎 Investors & Partners
-Are you looking to partner with or invest in the future of agentic infrastructure? Read our **[Investor Pitch: The Agentic Infrastructure Play](INVESTORS.md)** to understand our hybrid business model and where we stand today. For inquiries, reach out to **[hello@dirgha.ai](mailto:hello@dirgha.ai)**.
+For current verified metrics, active software milestones, or grant and pilot inquiries, see [dirgha.ai](https://dirgha.ai) or reach out to **[hello@dirgha.ai](mailto:hello@dirgha.ai)** / **[salik@dirgha.ai](mailto:salik@dirgha.ai)**. Historical April 2026 investor notes are preserved in [`archive/INVESTORS.md`](archive/INVESTORS.md).
 
 ---
 
@@ -51,11 +53,9 @@ Read **[Why Bharat Needs a Sovereign Coding CLI](WHY_BHARAT_NEEDS_DIRGHA_CLI.md)
 
 ---
 
-## 🗺️ Competitive Landscape & Roadmap
-Curious how we stack up against the top 50 tech giants (Google, Apple, Microsoft, NVIDIA, etc.)? 
-*   **[360° Competitive Landscape: Dirgha vs. The Giants](COMPETITIVE_LANDSCAPE.md)** 
-*   **[Full Parity Roadmap: Our Answer to Apple, Google, Zoho & Tesla](FULL_PARITY_ROADMAP.md)**
-*   **[Strategic Gaps: An Honest Audit of the 360° Vision](STRATEGIC_GAPS.md)**
+## 🗺️ Historical Strategy & Planning Archive
+Earlier April 2026 strategy memos, landscape scans, and parity drafts are preserved for provenance in [`archive/`](archive/README.md):
+*   **[Archive Index](archive/README.md)** — `INVESTORS.md`, `BUSINESS.md`, `COMPETITIVE_LANDSCAPE.md`, `FULL_PARITY_ROADMAP.md`, `STRATEGIC_GAPS.md`, `RAMA_CHALLENGE.md`, and `DIRGHA_SESSION_INDEX.md`.
 
 ---
 
