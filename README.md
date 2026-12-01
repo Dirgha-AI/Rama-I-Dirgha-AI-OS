@@ -10,9 +10,11 @@
 
 This repository documents the long-term direction for Dirgha AI OS — how open, local-first security harnesses, verifiable traces, and sovereign compute fit together over a multi-year horizon.
 
-It is not yet released. What lives here is the architecture, the roadmap, the working principles, and the engineering depth that ties the **Dirgha Suite** — the open-source security harness and payment rail for AI, autonomous agents, and robots (`dirgha`, `arniko`, `lokahi`, `abundance-protocol`) — to our long-term hardware and physical-AI ambitions.
+It is not yet released. What lives here is the architecture, the roadmap, the working principles, and the engineering depth that ties the **Dirgha Suite** — the open-source security harness and payment rail for AI, autonomous agents, and robots (`dirgha`, `arniko`, `lokahi`, `abundance`) — to our long-term hardware and physical-AI ambitions.
 
 We believe software is no longer the bottleneck. The bottleneck is *verifiable execution* — deploying autonomous agents and physical-AI systems into real industries, real workflows, and real machines with deterministic rules, offline-verifiable receipts, and bounded spend. Dirgha AI OS is our long-form bet on how that gets done: open-source, community-driven, sovereign by default.
+
+**Contents** · [The Ecosystem](#-the-ecosystem) · [Investors & Partners](#-investors--partners) · [The First Principles Approach](#-the-first-principles-approach) · [The Global Compute Layer](#-the-global-compute-layer) · [The Seed: Why the CLI Comes First](#-the-seed-why-the-cli-comes-first) · [Historical Strategy & Planning Archive](#-historical-strategy--planning-archive) · [The Architecture: Three Layers](#-the-architecture-three-layers) · [Mission & Values](#-mission--values)
 
 ---
 
@@ -26,7 +28,7 @@ These are the core repositories under the [Dirgha-AI GitHub organization](https:
 | [**arniko**](https://github.com/Dirgha-AI/arniko) | Pre-release code, IaC, container, and supply-chain security scanner with reachability, execution proofs, and CSAF 2.0 VEX. | Apache-2.0 OR MPL-2.0 | `v0.2.1` |
 | [**lokahi**](https://github.com/Dirgha-AI/lokahi) | Deterministic fail-closed policy firewall for MCP tool calls and VLA robot action chunks (`pip install lokahi`). | Apache-2.0 | `v1.3.1` |
 | [**abundance**](https://github.com/Dirgha-AI/abundance) | Non-custodial agent spend caps, `x402` metering, EIP-712 dual-signature escrow, 2-of-3 Safe + Zodiac Roles, and AP2 mandates. | Apache-2.0 | Preview (`v0.1.1`) |
-| [**ahimsa-ai**](https://github.com/Dirgha-AI/ahimsa-ai) | Design-time AI impact assessments that compile into LOKAHI runtime manifests. | Apache-2.0 | `v0.1.1` |
+| [**ahimsa-ai**](https://github.com/Dirgha-AI/ahimsa-ai) | Design-time AI impact assessments that compile into LOKAHI runtime manifests. | MIT | `v0.1.1` |
 | [**Rama I — Dirgha AI OS**](https://github.com/Dirgha-AI/Rama-I-Dirgha-AI-OS) | This repo. Vision & architecture roadmap for sovereign agentic computers and physical-AI conformance. | Apache-2.0 | Roadmap |
 
 ---
@@ -66,14 +68,14 @@ Dirgha’s ecosystem is structured across three deeply integrated layers:
 ### Layer 1: Apps & Interfaces (Dirgha AI OS)
 The OS is the human-facing and agent-facing interface, powered by an AI-native kernel.
 *   **Writer & Creator Studio:** Dedicated workspaces for high-output content and media generation.
-*   **Dirgha Code:** The autonomous engine that builds and maintains software across the ecosystem.
+*   **Dirgha (`@dirgha/code`):** The autonomous engine that builds and maintains software across the ecosystem.
 *   **Arniko Security:** Ensuring every agentic action is sandboxed and secure.
 *   **World ERP:** A 360° digital infrastructure spanning Manufacturing, Education, Retail, and more. **[Read about the Universal Business OS](WORLD_ERP.md)**.
 *   **Education Genius:** Our strategy for global intelligence and agentic learning. **[Read the Education Strategy](EDUCATION_GENIUS.md)**.
 *   **The Dark Factory:** Autonomous, sovereign manufacturing for the future of India. **[Read the Dark Factory Roadmap](DARK_FACTORY.md)**.
 *   **Media & Distribution:** Owning the creative stack from prompt to profit. **[Read about Creator Studio & Purpose](MEDIA_DISTRIBUTION.md)**.
 
-### The .org Ecosystem (The Open Foundation)
+#### The .org Ecosystem (The Open Foundation)
 Dirgha.org stewards the foundational protocols, languages, and research required for sovereign compute. **[Read about the .org Ecosystem](DOT_ORG_ECOSYSTEM.md)**:
 *   **Jaya:** The sovereign programming language for native-language computation.
 *   **Mahakosh:** The decentralized infinite knowledge graph.
