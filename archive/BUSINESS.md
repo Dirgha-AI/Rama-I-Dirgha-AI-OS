@@ -22,7 +22,7 @@ Opus or on Llama."
 
 Annual plans and team seats come in a later release. Enterprise
 contracts are available for regulated workloads — email
-`enterprise@dirgha.ai`.
+`hello@dirgha.ai`.
 
 ## BYOK (bring your own key)
 
@@ -66,5 +66,5 @@ donation rails: Stripe, Razorpay, Lightning, and on-chain Bitcoin.
 ## Questions
 
 - Pricing: [dirgha.ai](https://dirgha.ai) or `hello@dirgha.ai`
-- Enterprise: `enterprise@dirgha.ai`
-- Security: `security@dirgha.ai`
+- Enterprise: `hello@dirgha.ai`
+- Security: `hello@dirgha.ai`

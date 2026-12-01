@@ -166,6 +166,6 @@ That is what a Bharati operating system looks like. Not a flag. A 543 KB tarball
 - **Source:** [github.com/Dirgha-AI/dirgha-code](https://github.com/Dirgha-AI/dirgha-code)
 - **Contribute:** [CONTRIBUTING.md](https://github.com/Dirgha-AI/dirgha-code/blob/main/CONTRIBUTING.md) — beginner's guide, supported providers, glossary
 - **Discuss:** [github.com/Dirgha-AI/dirgha-code/issues](https://github.com/Dirgha-AI/dirgha-code/issues)
-- **Reach out:** team@dirgha.ai
+- **Reach out:** hello@dirgha.ai
 
 The CLI is one of the most accessible places to make a contribution to the agentic OS. Pick a typo, add a theme, integrate a new provider, or write a skill. The barrier to a first PR is intentionally low.

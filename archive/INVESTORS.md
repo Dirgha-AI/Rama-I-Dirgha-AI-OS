@@ -58,7 +58,7 @@ We offer a bifurcated entry point for capital:
 We are looking for partners who understand that the future of computing is open, sovereign, and agentic.
 
 **Contact our team at:**
-**[partner@dirgha.ai](mailto:partner@dirgha.ai)**
+**[hello@dirgha.ai](mailto:hello@dirgha.ai)**
 
 **Dirgha — Accelerate Abundance.**
 

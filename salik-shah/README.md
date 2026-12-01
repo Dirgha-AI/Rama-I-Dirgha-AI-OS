@@ -1,7 +1,7 @@
 # Salik Shah
 **Founder, Dirgha AI**
 
-[X: @salik](https://x.com/salik) | [LinkedIn](https://www.linkedin.com/in/salikshah/) | [salikshah.com](https://salikshah.com) | [partner@dirgha.ai](mailto:partner@dirgha.ai)
+[X: @salik](https://x.com/salik) | [LinkedIn](https://www.linkedin.com/in/salikshah/) | [salikshah.com](https://salikshah.com) | [hello@dirgha.ai](mailto:hello@dirgha.ai)
 
 ---
 
