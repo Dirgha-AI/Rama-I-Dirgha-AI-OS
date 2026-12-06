@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.svg" alt="Rama I — Dirgha AI OS: Sovereign agentic computing, long-horizon architecture">
+</p>
+
 <div align="center">
 
 # Rama I — Dirgha AI OS
@@ -6,7 +10,9 @@
 
 </div>
 
-> **Repository scope:** This repository is a **public vision, essays, and architecture archive** — not a shipping operating system release. For active, tested open-source software, see [`Dirgha-AI/dirgha`](https://github.com/Dirgha-AI/dirgha) (`v2.0.3`), [`Dirgha-AI/arniko`](https://github.com/Dirgha-AI/arniko) (`v0.2.1`), [`Dirgha-AI/lokahi`](https://github.com/Dirgha-AI/lokahi) (`v1.3.1`), and [`Dirgha-AI/abundance`](https://github.com/Dirgha-AI/abundance) (`v0.1.1` preview). Earlier April 2026 planning drafts are preserved under [`archive/`](archive/README.md).
+> **Repository scope:** This repository is a **public vision, essays, and architecture archive** — not a shipping operating system release. For active, tested open-source software, see [`Dirgha-AI/dirgha`](https://github.com/Dirgha-AI/dirgha), [`Dirgha-AI/arniko`](https://github.com/Dirgha-AI/arniko), [`Dirgha-AI/lokahi`](https://github.com/Dirgha-AI/lokahi), and [`Dirgha-AI/abundance`](https://github.com/Dirgha-AI/abundance). Earlier April 2026 planning drafts are preserved under [`archive/`](archive/README.md).
+
+This repository is the long-horizon vision and architecture archive. Shipped, tested software lives in the linked repositories; layers and capabilities described below as roadmap or vision are direction for future work, not current releases.
 
 This repository documents the long-term direction for Dirgha AI OS — how open, local-first security harnesses, verifiable traces, and sovereign compute fit together over a multi-year horizon.
 
@@ -14,54 +20,52 @@ It is not yet released. What lives here is the architecture, the roadmap, the wo
 
 We believe software is no longer the bottleneck. The bottleneck is *verifiable execution* — deploying autonomous agents and physical-AI systems into real industries, real workflows, and real machines with deterministic rules, offline-verifiable receipts, and bounded spend. Dirgha AI OS is our long-form bet on how that gets done: open-source, community-driven, sovereign by default.
 
-**Contents** · [The Ecosystem](#-the-ecosystem) · [Investors & Partners](#-investors--partners) · [The First Principles Approach](#-the-first-principles-approach) · [The Global Compute Layer](#-the-global-compute-layer) · [The Seed: Why the CLI Comes First](#-the-seed-why-the-cli-comes-first) · [Historical Strategy & Planning Archive](#-historical-strategy--planning-archive) · [The Architecture: Three Layers](#-the-architecture-three-layers) · [Mission & Values](#-mission--values)
+**Contents** · [The ecosystem](#the-ecosystem) · [Investors and partners](#investors-and-partners) · [The first principles approach](#the-first-principles-approach) · [The global compute layer](#the-global-compute-layer) · [The seed: why the CLI comes first](#the-seed-why-the-cli-comes-first) · [Historical strategy and planning archive](#historical-strategy-and-planning-archive) · [The architecture: three layers](#the-architecture-three-layers) · [Mission and values](#mission-and-values)
 
----
 
-## 🛠️ The Ecosystem
+## The ecosystem
 
 These are the core repositories under the [Dirgha-AI GitHub organization](https://github.com/Dirgha-AI):
 
 | Repo | What it does | License | Status |
 |---|---|---|---|
-| [**dirgha**](https://github.com/Dirgha-AI/dirgha) | Local coding agent (`@dirgha/code`), loopback SSE gateway, host-scoped execution (`hostd`), desktop sidecar, and MuJoCo robotics harness. | Apache-2.0 | `v2.0.3` |
-| [**arniko**](https://github.com/Dirgha-AI/arniko) | Pre-release code, IaC, container, and supply-chain security scanner with reachability, execution proofs, and CSAF 2.0 VEX. | Apache-2.0 OR MPL-2.0 | `v0.2.1` |
-| [**lokahi**](https://github.com/Dirgha-AI/lokahi) | Deterministic fail-closed policy firewall for MCP tool calls and VLA robot action chunks (`pip install lokahi`). | Apache-2.0 | `v1.3.1` |
-| [**abundance**](https://github.com/Dirgha-AI/abundance) | Non-custodial agent spend caps, `x402` metering, EIP-712 dual-signature escrow, 2-of-3 Safe + Zodiac Roles, and AP2 mandates. | Apache-2.0 | Preview (`v0.1.1`) |
-| [**ahimsa-ai**](https://github.com/Dirgha-AI/ahimsa-ai) | Design-time AI impact assessments that compile into LOKAHI runtime manifests. | MIT | `v0.1.1` |
+| [**dirgha**](https://github.com/Dirgha-AI/dirgha) | Local coding agent (`@dirgha/code`), loopback SSE gateway, host-scoped execution (`hostd`), desktop sidecar, and MuJoCo robotics harness. | Apache-2.0 | See [Releases](https://github.com/Dirgha-AI/dirgha/releases) |
+| [**arniko**](https://github.com/Dirgha-AI/arniko) | Pre-release code, IaC, container, and supply-chain security scanner with reachability, execution proofs, and CSAF 2.0 VEX. | Apache-2.0 OR MPL-2.0 | See [Releases](https://github.com/Dirgha-AI/arniko/releases) |
+| [**lokahi**](https://github.com/Dirgha-AI/lokahi) | Deterministic fail-closed policy firewall for MCP tool calls and VLA robot action chunks (`pip install lokahi`). | Apache-2.0 | See [Releases](https://github.com/Dirgha-AI/lokahi/releases) |
+| [**abundance**](https://github.com/Dirgha-AI/abundance) | Non-custodial agent spend caps, `x402` metering, EIP-712 dual-signature escrow, 2-of-3 Safe + Zodiac Roles, and AP2 mandates. | Apache-2.0 | Preview |
+| [**ahimsa-ai**](https://github.com/Dirgha-AI/ahimsa-ai) | Design-time AI impact assessments that compile into LOKAHI runtime manifests. | MIT | See [Releases](https://github.com/Dirgha-AI/ahimsa-ai/releases) |
 | [**Rama I — Dirgha AI OS**](https://github.com/Dirgha-AI/Rama-I-Dirgha-AI-OS) | This repo. Vision & architecture roadmap for sovereign agentic computers and physical-AI conformance. | Apache-2.0 | Roadmap |
 
----
 
-## 💎 Investors & Partners
+## Investors and partners
+
 For current verified metrics, active software milestones, or grant and pilot inquiries, see [dirgha.ai](https://dirgha.ai) or reach out to **[hello@dirgha.ai](mailto:hello@dirgha.ai)**. Historical April 2026 investor notes are preserved in [`archive/INVESTORS.md`](archive/INVESTORS.md).
 
----
 
-## 🛠️ The First Principles Approach
+## The first principles approach
+
 We are building a vertically integrated infrastructure company. Our philosophy is modeled after the playbooks of SpaceX and Tesla: **control the entire supply chain, from atoms to bits.** Read our **[First Principles: From Atoms to Bits](ATOMS_TO_BITS.md)** to see how we are closing the loop between hardware and intelligence.
 
----
 
-## 🌍 The Global Compute Layer
+## The global compute layer
+
 Dirgha is the "Linux moment" for the Agentic Era—an open-source, sovereign foundation for world compute. Read our **[Global Infrastructure Layer Vision](GLOBAL_INFRA_LAYER.md)** to understand how we are building the bedrock for the future of decentralized intelligence.
 
----
 
-## 🌱 The Seed: Why the CLI Comes First
+## The seed: why the CLI comes first
+
 Every operating system starts with a kernel. **[Dirgha](https://github.com/Dirgha-AI/dirgha)** (`@dirgha/code`) — the open-source local coding agent, loopback gateway, and host execution runtime — is the kernel of the Dirgha Suite. It runs offline with local models or any configured provider, ships under **Apache-2.0**, and enforces deterministic LOKAHI rules before tools execute.
 
 Read **[Why Bharat Needs a Sovereign Coding CLI](WHY_BHARAT_NEEDS_DIRGHA_CLI.md)** for the strategic case — including concrete latency numbers from Bengaluru, the cost structure for self-taught developers in Tier-2 cities, the layered view of AI sovereignty, and an honest list of what the CLI does *not* solve.
 
----
 
-## 🗺️ Historical Strategy & Planning Archive
+## Historical strategy and planning archive
+
 Earlier April 2026 strategy memos, landscape scans, and parity drafts are preserved for provenance in [`archive/`](archive/README.md):
 *   **[Archive Index](archive/README.md)** — `INVESTORS.md`, `BUSINESS.md`, `COMPETITIVE_LANDSCAPE.md`, `FULL_PARITY_ROADMAP.md`, `STRATEGIC_GAPS.md`, `RAMA_CHALLENGE.md`, and `DIRGHA_SESSION_INDEX.md`.
 
----
 
-## 🏗️ The Architecture: Three Layers
+## The architecture: three layers
 
 Dirgha’s ecosystem is structured across three deeply integrated layers:
 
@@ -93,9 +97,8 @@ The physical and cryptoeconomic foundation.
 *   **Abundance Protocol:**\* The decentralized mesh of GPU/CPU nodes running real AI inference.
 *   **Rama I:**\* Our hardware vision — sovereign, open-source computers built on RISC-V architecture (C-DAC VEGA and IIT Madras SHAKTI processors).
 
----
 
-## 🌍 Mission & Values
+## Mission and values
 
 In the legacy economy, value accrued to those who wrote software. In the agentic economy, value accrues to those who can autonomously orchestrate work. Our mission is to provide the infrastructure layer for sovereign compute globally — secure, open, and decentralized.
 
@@ -103,9 +106,8 @@ In the legacy economy, value accrued to those who wrote software. In the agentic
 **Partnerships:** [hello@dirgha.ai](mailto:hello@dirgha.ai)  
 **Contributing:** Each repository ships a `CONTRIBUTING.md` and `CODE_OF_CONDUCT.md`.
 
----
 
-### 🙏
+### A closing verse
 
 > ज्योतिःशिला सर्वगम् । जयावर्ष कुटुम्बकम् ॥  
 > ॐ सत्ये करुणायां न्याये विद्यते प्रेम शिवम् ॥  
@@ -116,9 +118,8 @@ In the legacy economy, value accrued to those who wrote software. In the agentic
 > **The light of shila is all-pervading; the world is a family.**  
 > **In truth, compassion, and justice, love exists — auspicious and divine.**
 
----
 
-### 🏹 The Call of Bharat
+### The call of Bharat
 
 Dirgha is not a project that can be built by one; it is a call that has echoed through our history. It is a reflection of the ethos of Bharat—the understanding that greatness is built stone by stone. 
 
@@ -132,9 +133,9 @@ We are architecting fully indigenous, agentic, sovereign AI computers.
 **Dirgha — Accelerate Abundance.**  
 🇮🇳💻🙏
 
----
 
-### 🧬 Founder & Vision
+### Founder and vision
+
 Dirgha AI is founded by **Salik Shah**, a self-taught polymath, writer, and technologist.
 *   **[Salik Shah: Biography & Professional Profile](salik-shah/README.md)**
 *   **[Why Salik Shah? Connecting the Dots to Dirgha](salik-shah/WHY_SALIK_SHAH.md)** — The Architect’s Intent.
@@ -144,7 +145,16 @@ Dirgha AI is founded by **Salik Shah**, a self-taught polymath, writer, and tech
 **Dirgha — The Agentic Operating System.**
 *Accelerate Abundance.*
 
----
 
 ### Legend
 > **\*** Items marked with an asterisk are on the committed roadmap and in active development toward public launch. All items reflect the full Dirgha vision; asterisked items are not yet shipping in production. Released modules and existing infrastructure run at [dirgha.ai](https://dirgha.ai).
+
+---
+
+<div align="center">
+
+[Website](https://dirgha.ai) · [GitHub](https://github.com/Dirgha-AI) · [X](https://x.com/salik) · [Sponsor](https://github.com/sponsors/Dirgha-AI) · [Contact](mailto:hello@dirgha.ai)
+
+<sub>Dirgha builds open runtime, security, and payment infrastructure for enterprise agents and robots.</sub>
+
+</div>

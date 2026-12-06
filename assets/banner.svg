@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2560 960" width="2560" height="960" role="img" aria-label="Rama I — Dirgha AI OS: Sovereign agentic computing, long-horizon architecture">
+<rect x="0" y="0" width="2560" height="960" fill="#f4efe4"/>
+<line x1="0" y1="0" x2="0" y2="960" stroke="#a8734a" stroke-width="1" opacity="0.18"/>
+<line x1="160" y1="0" x2="160" y2="960" stroke="#a8734a" stroke-width="1" opacity="0.18"/>
+<line x1="320" y1="0" x2="320" y2="960" stroke="#a8734a" stroke-width="1" opacity="0.18"/>
+<line x1="480" y1="0" x2="480" y2="960" stroke="#a8734a" stroke-width="1" opacity="0.18"/>
+<line x1="640" y1="0" x2="640" y2="960" stroke="#a8734a" stroke-width="1" opacity="0.18"/>
+<line x1="800" y1="0" x2="800" y2="960" stroke="#a8734a" stroke-width="1" opacity="0.18"/>
+<line x1="960" y1="0" x2="960" y2="960" stroke="#a8734a" stroke-width="1" opacity="0.18"/>
+<line x1="1120" y1="0" x2="1120" y2="960" stroke="#a8734a" stroke-width="1" opacity="0.18"/>
+<line x1="1280" y1="0" x2="1280" y2="960" stroke="#a8734a" stroke-width="1" opacity="0.18"/>
+<line x1="1440" y1="0" x2="1440" y2="960" stroke="#a8734a" stroke-width="1" opacity="0.18"/>
+<line x1="1600" y1="0" x2="1600" y2="960" stroke="#a8734a" stroke-width="1" opacity="0.18"/>
+<line x1="1760" y1="0" x2="1760" y2="960" stroke="#a8734a" stroke-width="1" opacity="0.18"/>
+<line x1="1920" y1="0" x2="1920" y2="960" stroke="#a8734a" stroke-width="1" opacity="0.18"/>
+<line x1="2080" y1="0" x2="2080" y2="960" stroke="#a8734a" stroke-width="1" opacity="0.18"/>
+<line x1="2240" y1="0" x2="2240" y2="960" stroke="#a8734a" stroke-width="1" opacity="0.18"/>
+<line x1="2400" y1="0" x2="2400" y2="960" stroke="#a8734a" stroke-width="1" opacity="0.18"/>
+<line x1="2560" y1="0" x2="2560" y2="960" stroke="#a8734a" stroke-width="1" opacity="0.18"/>
+<line x1="0" y1="0" x2="2560" y2="0" stroke="#a8734a" stroke-width="1" opacity="0.18"/>
+<line x1="0" y1="160" x2="2560" y2="160" stroke="#a8734a" stroke-width="1" opacity="0.18"/>
+<line x1="0" y1="320" x2="2560" y2="320" stroke="#a8734a" stroke-width="1" opacity="0.18"/>
+<line x1="0" y1="480" x2="2560" y2="480" stroke="#a8734a" stroke-width="1" opacity="0.18"/>
+<line x1="0" y1="640" x2="2560" y2="640" stroke="#a8734a" stroke-width="1" opacity="0.18"/>
+<line x1="0" y1="800" x2="2560" y2="800" stroke="#a8734a" stroke-width="1" opacity="0.18"/>
+<line x1="0" y1="960" x2="2560" y2="960" stroke="#a8734a" stroke-width="1" opacity="0.18"/>
+<rect x="24" y="24" width="2512" height="912" fill="none" stroke="#963d2b" stroke-width="3"/>
+<line x1="24" y1="700" x2="2536" y2="700" stroke="#a8734a" stroke-width="2"/>
+<text x="1280" y="380" font-family="Georgia, serif" font-size="150" fill="#191612" text-anchor="middle">Rama I — Dirgha AI OS</text>
+<text x="1280" y="480" font-family="Arial, sans-serif" font-size="52" fill="#963d2b" text-anchor="middle">Sovereign agentic computing, long-horizon architecture</text>
+<line x1="280" y1="802" x2="1840" y2="802" stroke="#a8734a" stroke-width="3"/>
+<rect x="280" y="760" width="360" height="84" fill="none" stroke="#963d2b" stroke-width="2"/>
+<text x="460" y="812" font-family="Arial, sans-serif" font-size="34" fill="#191612" text-anchor="middle">Applications</text>
+<rect x="680" y="760" width="360" height="84" fill="none" stroke="#963d2b" stroke-width="2"/>
+<text x="860" y="812" font-family="Arial, sans-serif" font-size="34" fill="#191612" text-anchor="middle">Agent infrastructure</text>
+<rect x="1080" y="760" width="360" height="84" fill="none" stroke="#963d2b" stroke-width="2"/>
+<text x="1260" y="812" font-family="Arial, sans-serif" font-size="34" fill="#191612" text-anchor="middle">Sovereign compute</text>
+<rect x="1480" y="760" width="360" height="84" fill="none" stroke="#963d2b" stroke-width="2"/>
+<text x="1660" y="812" font-family="Arial, sans-serif" font-size="34" fill="#191612" text-anchor="middle">RISC-V hardware</text>
+<text x="1280" y="902" font-family="Arial, sans-serif" font-size="36" fill="#191612" text-anchor="middle">GitHub: https://github.com/Dirgha-AI/Rama-I-Dirgha-AI-OS &#183; X: @salik</text>
+</svg>

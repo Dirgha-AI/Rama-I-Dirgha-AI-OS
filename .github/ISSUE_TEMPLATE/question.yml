@@ -1,0 +1,21 @@
+name: Question
+description: Ask how to use this project or clarify documented behavior.
+title: "[question]: "
+labels: [question]
+body:
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What have you tried?
+      description: Docs, README sections, and commands already attempted.
+  - type: input
+    id: context
+    attributes:
+      label: Context
+      placeholder: "Version or commit, OS, runtime, relevant configuration"

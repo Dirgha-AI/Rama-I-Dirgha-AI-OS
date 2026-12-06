@@ -1,0 +1,48 @@
+name: Bug report
+description: Something crashed, produced wrong output, or did not work as documented.
+title: "[bug]: "
+labels: [bug]
+body:
+  - type: textarea
+    id: summary
+    attributes:
+      label: What happened?
+      description: Describe the bug in one or two sentences.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to reproduce
+      description: Minimal steps, including inputs or configuration.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+  - type: input
+    id: environment
+    attributes:
+      label: Environment
+      placeholder: "Version or commit, OS, Python/Node version, relevant configuration"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Redact API keys, tokens, and anything secret before pasting.
+      render: shell
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I searched existing issues and discussions.
+          required: true
+        - label: I can reproduce this on the latest release.
+          required: true
+        - label: I am willing to submit a fix.

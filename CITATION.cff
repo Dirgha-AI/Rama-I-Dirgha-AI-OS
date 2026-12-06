@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use Rama I — Dirgha AI OS, please cite it using this metadata."
+type: software
+title: "Rama I — Dirgha AI OS"
+abstract: "Vision and architecture archive for a sovereign, agentic AI operating system and physical-AI stack."
+license: Apache-2.0
+repository-code: "https://github.com/Dirgha-AI/Rama-I-Dirgha-AI-OS"
+url: "https://github.com/Dirgha-AI/Rama-I-Dirgha-AI-OS"
+authors:
+  - family-names: "Shah"
+    given-names: "Salik"
+    affiliation: "Dirgha AI"
+    website: "https://salikshah.com"
+keywords:
+  - "sovereign-ai"
+  - "physical-ai"
+  - "risc-v"
+  - "architecture"
+  - "roadmap"
+  - "ai-agents"
+  - "dirgha-ai"
+  - "verifiable"
