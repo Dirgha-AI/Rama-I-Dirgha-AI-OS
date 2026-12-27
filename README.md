@@ -1,4 +1,5 @@
 <div align="center">
+  <img src="assets/banner.png" alt="Rama I historical archive of Dirgha architecture and design essays" width="100%">
 
 # Rama I: architecture archive
 
